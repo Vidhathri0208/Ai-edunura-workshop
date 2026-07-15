@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Edunura Workshop Landing Page",
+  "description": "Exclusive AI Graphic Design and Video Workshop landing page featuring editorial aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
